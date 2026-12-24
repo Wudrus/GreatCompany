@@ -3,6 +3,7 @@ title: 0-3 - Clerks | Клерки
 description: Грехи клеркового отдела.
 completion: true
 category: Пролог
+draft: true
 ---
 # 0-3 - Клерки
 <table>

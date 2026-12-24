@@ -1,0 +1,21 @@
+---
+title: История
+aliases:
+  - История
+---
+- 0 - First Task | Первое Задание
+	- [[0-1-arrival|0 - 1 - Arrival | Прибытие]]
+	- [[0-2-agents|0 - 2 - Agent | Агенты]]
+	- [[0-3-office-workers|0 - 3 - Office Workers | Офисники]]
+	- [[0-4-mistake|0 - 4 - Mistake | Ошибка]]
+- 0.1 - Check Up | Проверка
+	- [[0.1-1-the-problem|0.1 - 1 - The Problem | Проблема]]
+	- [[0.1-2-deceive|0.1 - 2 - Deceive | Обманывай]]
+	- [[0.1-3-endure|0.1 - 3 - Endure | Выдерживай]]
+	- [[0.1-4-disorient|0.1 - 4 - Disorient | Дизориентируй]]
+	- [[0.1-5-go|0.1 - 5 - Go | Иди]]
+	- [[0.1-6-overwhelm|0.1 - 6 - Overwhelm | Сокруши]]
+	- [[0.1-7-focus|0.1 - 7 - Focus | Фокусируйся]]
+	- [[0.1-8-weaken|0.1 - 8 - Weaken | Ослаби]]
+	- [[0.1-9-support|0.1 - 9 - Support | Поддержи]]
+- [[0.2-brightless-night|0.2 - Brightless Night | Несветлая ночь]]

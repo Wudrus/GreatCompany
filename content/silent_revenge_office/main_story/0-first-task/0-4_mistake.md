@@ -3,6 +3,7 @@ title: 0-4 - Mistake | Ошибка
 description: Раскрытие названия Офиса.
 completion: true
 category: Пролог
+draft: true
 ---
 # 0-4 - Ошибка
 <table>

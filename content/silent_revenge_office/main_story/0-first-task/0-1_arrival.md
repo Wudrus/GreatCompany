@@ -3,6 +3,7 @@ title: 0-1 - Arrival | Прибытие
 description: Раскрытие имён Работников.
 completion: true
 category: Пролог
+draft: true
 ---
 
 # 0-1 - Прибытие

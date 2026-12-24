@@ -3,6 +3,7 @@ title: 0-2 - Field | Поле
 description: Грехи полевого отдела.
 completion: true
 category: Пролог
+draft: true
 ---
 # 0-2 - Поле
 <table>

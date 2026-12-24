@@ -8,6 +8,7 @@ title: 0. First Task | Первый заказ
 completion: true
 category: Пролог
 description: Введение, намёки на грех каждого Работника.
+draft: true
 ---
 # 0 - First Task - Первый Заказ
 Является введением.  
